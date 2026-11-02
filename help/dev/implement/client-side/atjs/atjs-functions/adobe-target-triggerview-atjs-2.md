@@ -1,27 +1,30 @@
 ---
 keywords: adobe.target.triggerView， triggerView， triggerview， trigger view， at.js，函数，函数， viewName， viewname，视图名称， adobe.target.triggerView1
-description: 对 [!DNL Adobe Target] at.js JavaScript库使用adobe.target.triggerView()函数，以便在单页应用程序(SPA)中使用。 (at.js 2.x)
+description: 对[!DNL Adobe Target] at.js JavaScript库使用adobe.target.triggerView()函数，以便在单页应用程序(SPA)中使用。 (at.js 2.x)
 title: 如何使用adobe.target.triggerView()函数？
 feature: at.js
 exl-id: d6130c56-4e77-4668-ad21-a5b335f8b234
 TQID: https://experienceleague.adobe.com/pBC1GRKG0mxeaZ1hfaByKv2tu-XScrSJfm7lUw-3yKw
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: a1af9d2c909d9b3d506dd4875d1bd75149dbf636
 workflow-type: tm+mt
-source-wordcount: 446
+source-wordcount: '447'
 ht-degree: 19%
-
 ---
-
 # adobe.target.triggerView (viewName, options) - at.js 2.x
 
 每当加载新页面或重新渲染页面上的组件时，都可以调用此函数。 应为单页应用程序(SPA)实施`adobe.target.triggerView()`以使用[!UICONTROL 可视化体验编辑器] (VEC)创建[!UICONTROL A/B测试]和[!UICONTROL 体验定位] (XT)活动。 如果未在网站上实施`[!UICONTROL adobe.target.triggerView()]`，则VEC无法用于SPA。 有关更多信息，请参阅[单页应用程序实施](/help/dev/implement/client-side/atjs/how-to-deployatjs/target-atjs-single-page-application.md)。
@@ -83,7 +86,7 @@ adobe.target.getOffers({
 
 ## 示例： `triggerView()`与[!UICONTROL Adobe可视化编辑帮助程序扩展的最佳兼容性]
 
-使用[Adobe可视化编辑帮助程序扩展](https://experienceleague.adobe.com/zh-hans/docs/target/using/experiences/vec/troubleshoot-composer/visual-editing-helper-extension){target=_blank}时，请考虑以下事项：
+使用[Adobe可视化编辑帮助程序扩展](https://experienceleague.adobe.com/en/docs/target/using/experiences/vec/troubleshoot-composer/visual-editing-helper-extension){target=_blank}时，请考虑以下事项：
 
 由于[!DNL Googl]e为[!DNL Chrome]扩展添加了新的V3清单策略，[!UICONTROL 可视化编辑帮助程序扩展]必须等待`DOMContentLoaded`事件才能在VEC中加载[!DNL Target]库。 此延迟可能会导致网页在创作库准备就绪之前触发`triggerView()`调用，从而导致在加载时未填充视图。
 

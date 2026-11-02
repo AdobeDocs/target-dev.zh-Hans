@@ -1,42 +1,49 @@
 ---
 keywords: 系统图，闪烁， at.js，实施， javascript库， js， atjs， $8
-description: 了解 [!DNL Target] at.js JavaScript 库函数，包括用于帮助您了解页面加载时的工作流的系统图。
+description: 了解[!DNL Target] at.js JavaScript库函数，包括用于帮助您了解页面加载时的工作流的系统图。
 title: at.js Javascript 库如何工作？
 feature: at.js
 exl-id: 9183797c-857b-4b7f-a573-6bb1d583f7b1
 TQID: https://experienceleague.adobe.com/ZyfwRiSeZDL-gFA-3MehXoNO5XhdANPaAmHqDxVeQ-g
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: adee20bd-51f4-461d-b9db-d215f8756eeb
+    internal-label: Audiences
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
+    internal-label: Personalization
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 1220
-ht-degree: 54%
-
+source-wordcount: '1221'
+ht-degree: 52%
 ---
-
 # at.js 的工作原理
 
 在客户端实施 [!DNL Adobe Target] 必须使用 at.js JavaScript 库。
 
-在 [!DNL Adobe Target] 的客户端实施中，[!DNL Target] 会将与活动相关联的体验直接交付给客户端浏览器。 浏览器将决定要显示的体验，然后显示该体验。 借助客户端实施，您可以使用 WYSIWYG 编辑器、[可视化体验编辑器](https://experienceleague.adobe.com/docs/target/using/experiences/vec/visual-experience-composer.html?lang=zh-Hans) (VEC)，或者非可视化界面（[基于表单的体验编辑器](https://experienceleague.adobe.com/docs/target/using/experiences/form-experience-composer.html?lang=zh-Hans)）来创建测试和个性化体验。
+在 [!DNL Adobe Target] 的客户端实施中，[!DNL Target] 会将与活动相关联的体验直接交付给客户端浏览器。 浏览器将决定要显示的体验，然后显示该体验。 借助客户端实施，您可以使用 WYSIWYG 编辑器、[可视化体验编辑器](https://experienceleague.adobe.com/docs/target/using/experiences/vec/visual-experience-composer.html) (VEC)，或者非可视化界面（[基于表单的体验编辑器](https://experienceleague.adobe.com/docs/target/using/experiences/form-experience-composer.html)）来创建测试和个性化体验。
 
 ## 什么是 at.js？
 
 at.js库是[!DNL Adobe Target]的客户端实施的实施库。 使用 at.js 库可缩短 Web 实施的页面加载时间，并为单页应用程序提供更好的实施选项。 at.js 是推荐使用的实施库，会经常更新功能。 我们建议所有客户实施或迁移到[最新版本的at.js](/help/dev/implement/client-side/atjs/target-atjs-versions.md)。
 
-有关更多信息，请参阅 [Target JavaScript 库](https://experienceleague.adobe.com/docs/target/using/introduction/how-target-works.html?lang=zh-Hans#libraries)。
+有关更多信息，请参阅 [Target JavaScript 库](https://experienceleague.adobe.com/docs/target/using/introduction/how-target-works.html#libraries)。
 
 在下图所示的[!DNL Target]实施中，实施了以下Adobe Experience Cloud解决方案： [!DNL Analytics]、Target和[!DNL Audience Manager]。 此外，还实施了以下[!DNL Experience Cloud]个核心服务： [!DNL Adobe Experience Platform]、[!UICONTROL 受众]和[!UICONTROL 访客ID服务]。
 
@@ -89,7 +96,7 @@ at.js 2.x 增强了 Adobe Target 对 SPA 的支持，并与其他 Experience Clo
 
 >[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
 
-有关更多信息，请参阅[了解 at.js 2.x 的工作方式](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=zh-Hans)。
+有关更多信息，请参阅[了解 at.js 2.x 的工作方式](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html)。
 
 ## at.js 1.x 流程图
 

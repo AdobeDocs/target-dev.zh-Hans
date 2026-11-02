@@ -1,40 +1,49 @@
 ---
 keywords: 概述和参考， webkit， cookie，第一方，第三方，第一方，第三方，
-description: 了解 [!DNL Target] Cookie行为（第一方Cookie、第三方和第一方Cookie，或仅第三方Cookie）。
-title: 可在何处找到有关 [!DNL Target] Cookie的信息？
+description: 了解[!DNL Target] Cookie行为（第一方Cookie、第三方和第一方Cookie，或仅第三方Cookie）。
+title: 可在何处找到有关[!DNL Target] Cookie的信息？
 feature: at.js
 exl-id: d44e02ce-8920-4130-bcad-699ca77c0dad
 TQID: https://experienceleague.adobe.com/Uc9Gb06t9DIkvBvLQJ9ZhopE8pyJovjyrQdsUmFD9-o
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: adee20bd-51f4-461d-b9db-d215f8756eeb
+    internal-label: Audiences
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
+    internal-label: Machine learning
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+    internal-label: Privacy
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 1692
+source-wordcount: '1694'
 ht-degree: 49%
-
 ---
-
 # [!DNL Target] Cookie
 
 Cookie 行为取决于它是第一方 Cookie、第三方和第一方 Cookie，还是仅仅为第三方 Cookie。
 
 >[!NOTE]
 >
->有关[!DNL Target]使用的不同Cookie的详细信息，请参阅&#x200B;*Experience Cloud中央界面组件指南*&#x200B;中的[[!DNL Adobe Target] Cookie](https://experienceleague.adobe.com/docs/core-services/interface/administration/ec-cookies/cookies-target.html?lang=zh-Hans){target=_blank}。
+>有关[!DNL Target]使用的不同Cookie的详细信息，请参阅&#x200B;*Experience Cloud中央界面组件指南*&#x200B;中的[[!DNL Adobe Target] Cookie](https://experienceleague.adobe.com/docs/core-services/interface/administration/ec-cookies/cookies-target.html){target=_blank}。
 >
 >本主题包含有关 `mboxSession` 和 `mboxPC` 的信息。 实施最佳实践建议您不要使用Cookie数据链接或存储敏感信息：`mboxSession`或`mboxPC`。
 
@@ -42,7 +51,7 @@ Cookie 行为取决于它是第一方 Cookie、第三方和第一方 Cookie，�
 
 ## 何时使用第一方或第三方Cookie
 
-您的网站设置决定了您要使用的 Cookie。 在尝试了解第一方和第三方Cookie时，了解[!DNL Target]的工作方式会很有帮助。 有关详细信息，请参阅[工作方式 [!DNL Adobe] [!DNL Target]](https://experienceleague.adobe.com/docs/target/using/introduction/how-target-works.html?lang=zh-Hans)。
+您的网站设置决定了您要使用的 Cookie。 在尝试了解第一方和第三方Cookie时，了解[!DNL Target]的工作方式会很有帮助。 有关详细信息，请参阅[工作方式 [!DNL Adobe] [!DNL Target]](https://experienceleague.adobe.com/docs/target/using/introduction/how-target-works.html)。
 
 下面提供了 Cookie 的三个主要用例：
 
@@ -157,4 +166,4 @@ Cookie会保留各种值以管理访客体验促销活动的方式：
 | 受影响的功能 | 详细信息 |
 |--- |--- |
 | 选择退出支持 | Apple 的 WebKit 跟踪更改会中断选择退出支持。<br />Target 选择退出使用 `clientcode.tt.omtrdc.net` 域中的一个 Cookie。 有关更多详细信息，请参阅[隐私](privacy.md)。<br />Target支持两种选择退出：<ul><li>一种是按客户端退出（客户端管理选择退出链接）。</li><li>一个通过[!DNL Adobe]选择用户退出所有客户的所有[!DNL Target]功能。</li></ul>这两种方法都使用第三方 Cookie。 |
-| Target 活动 | 客户可以为其[!DNL Target]帐户（最长90天）选择其[配置文件生命周期长度](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/visitor-profile-lifetime.html?lang=zh-Hans)。 问题在于如果帐户的配置文件生命周期超过30天，并且由于客户的域已被标记为跨站点跟踪用户而清除了第一方Cookie，则Safari访客的行为将在Target的以下区域中受到影响：<br />**Target报表**：如果Safari用户进入活动，30天后返回活动，然后进行转化，则该用户将会被计为两个访客和一次转化。<br />对于使用Analytics作为报表源(A4T)的活动，此行为是相同的。<br />**配置文件和活动成员资格**：<ul><li>第一方 Cookie 过期后会擦除配置文件数据。</li><li>第一方 Cookie 过期后会擦除活动成员资格。</li><li> 对于使用第三方Cookie实施或第一方和第三方Cookie实施的帐户，[!DNL Target]在Safari中不起作用。 这不是一种新的行为。 Safari暂时不允许使用第三方Cookie。</li></ul><br />**建议**：如果担心客户域可能会被标记为跨会话跟踪访客，则最安全的做法是将Target中的配置文件生命周期设置为等于或少于30天。 此限制可确保在Safari和所有其他浏览器中以类似的方式对用户进行跟踪。 |
+| Target 活动 | 客户可以为其[!DNL Target]帐户（最长90天）选择其[配置文件生命周期长度](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/visitor-profile-lifetime.html)。 问题在于如果帐户的配置文件生命周期超过30天，并且由于客户的域已被标记为跨站点跟踪用户而清除了第一方Cookie，则Safari访客的行为将在Target的以下区域中受到影响：<br />**Target报表**：如果Safari用户进入活动，30天后返回活动，然后进行转化，则该用户将会被计为两个访客和一次转化。<br />对于使用Analytics作为报表源(A4T)的活动，此行为是相同的。<br />**配置文件和活动成员资格**：<ul><li>第一方 Cookie 过期后会擦除配置文件数据。</li><li>第一方 Cookie 过期后会擦除活动成员资格。</li><li> 对于使用第三方Cookie实施或第一方和第三方Cookie实施的帐户，[!DNL Target]在Safari中不起作用。 这不是一种新的行为。 Safari暂时不允许使用第三方Cookie。</li></ul><br />**建议**：如果担心客户域可能会被标记为跨会话跟踪访客，则最安全的做法是将Target中的配置文件生命周期设置为等于或少于30天。 此限制可确保在Safari和所有其他浏览器中以类似的方式对用户进行跟踪。 |

@@ -1,27 +1,30 @@
 ---
 keywords: 全局mbox参数， targetPageParams，查询字符串，数组， json， dtm
-description: 了解如何使用[!UICONTROL targetPageParams]函数将其他定位或上下文信息传递到 [!DNL Adobe Target] 全局mbox。
+description: 了解如何使用[!UICONTROL targetPageParams]函数将其他定位或上下文信息传递到[!DNL Adobe Target]全局mbox。
 title: 如何将参数传递到全局mbox？
 feature: at.js
 exl-id: 2a6be3e4-a618-4812-9e87-b01789705c40
 TQID: https://experienceleague.adobe.com/MRdqU23ARg1E-gf8QDbXOpaVJWd9Fx1pqJ4QXjsBdtA
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 378
+source-wordcount: '379'
 ht-degree: 60%
-
 ---
-
 # 将参数传递到全局 mbox
 
 JavaScript `targetPageParams`函数用于将参数传递到[!DNL Adobe Target]中的全局mbox。 任何要将其他定位/上下文信息传递到[!DNL Target]的方案都需要此项。
@@ -40,7 +43,7 @@ JavaScript `targetPageParams`函数用于将参数传递到[!DNL Adobe Target]�
 * JSON 对象
 * 以与号 (&amp;) 分隔的列表
 
-使用这三种方法可验证参数是否正确传递。 您还可以使用 [Adobe Experience Cloud 调试器](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=zh-Hans)来验证参数的传递。
+使用这三种方法可验证参数是否正确传递。 您还可以使用 [Adobe Experience Cloud 调试器](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html)来验证参数的传递。
 
 您必须先定义 JavaScript 函数，然后再向页面中添加全局 mbox。 函数名称必须为 `targetPageParams`。
 

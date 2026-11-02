@@ -1,25 +1,27 @@
 ---
 keywords: 实施、实施、设置、设置、客户属性
-description: 使用客户属性将数据导入 [!DNL Target] 。
-title: 如何使用客户属性将数据导入 [!DNL Target] ？
+description: 使用客户属性将数据导入[!DNL Target]。
+title: 如何使用客户属性将数据导入[!DNL Target]？
 feature: Implementation
 exl-id: d05cdd38-ba7c-4f29-a0ef-ae68619e7617
 TQID: https://experienceleague.adobe.com/bzK915y7fvjfZjTkSK2QWHDzmIN9SdAQiEguiUlc-r8
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 216
+source-wordcount: '218'
 ht-degree: 13%
-
 ---
-
 # 客户属性
 
 客户属性允许您通过FTP将访客配置文件数据上传到[!DNL Adobe Experience Cloud]。 上传后，使用[!DNL Adobe Analytics]和[!DNL Adobe Target]中的数据。
@@ -52,8 +54,8 @@ Target Standard客户可以应用五个属性，[!DNL Target Premium]客户可�
 
 ## 代码示例
 
-详细信息可在[创建客户属性来源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hans)中找到。
+详细信息可在[创建客户属性来源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html)中找到。
 
 ### 相关信息的链接
 
-[创建客户属性源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=zh-Hans)。
+[创建客户属性源并上传数据文件](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html)。

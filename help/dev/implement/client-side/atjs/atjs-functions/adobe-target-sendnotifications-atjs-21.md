@@ -1,27 +1,30 @@
 ---
 keywords: adobe.target.sendNotifications， sendNotifications， sendnotifications，发送通知，通知， at.js，函数，函数， $9
-description: 如果呈现的体验未使用[!UICONTROL applyOffer]，请使用适用于at.js的[!UICONTROL adobe.target.sendNotifications()]将通知发送给 [!DNL Target] edge。 (at.js.2.1 +)
+description: 在[!UICONTROL applyOffer]呈现体验时，使用针对at.js的[!UICONTROL adobe.target.sendNotifications()]将通知发送到[!DNL Target]边缘。 (at.js.2.1 +)
 title: 如何使用adobe.target.sendNotifications()函数？
 feature: at.js
 exl-id: 1a08da10-31a0-4b0b-af7d-91ed7d32c308
 TQID: https://experienceleague.adobe.com/QprkTK-0WGq-fzJ9e3FUSAZAandaZFiUY62-zQ6ajY8
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: a1af9d2c909d9b3d506dd4875d1bd75149dbf636
 workflow-type: tm+mt
-source-wordcount: 642
+source-wordcount: '643'
 ht-degree: 83%
-
 ---
-
 # [!UICONTROL adobe.target.sendNotifications(options)]
 
 在不使用`[!UICONTROL adobe.target.applyOffer()]`或`[!UICONTROL adobe.target.applyOffers()]`呈现体验时，此函数会向[!DNL Target]边缘发送通知。

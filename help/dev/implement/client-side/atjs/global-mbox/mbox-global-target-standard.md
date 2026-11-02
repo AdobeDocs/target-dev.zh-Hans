@@ -1,29 +1,34 @@
 ---
 keywords: 全局 mbox, Target Classic, 使用来自 Target Classic 的全局 mbox
-description: 了解如何在您的页面上为旧版实施创建全局mbox时，为 [!DNL Adobe Target] 活动使用旧版全局mbox。
+description: 了解如何在您的页面上为旧版实施创建全局mbox，并将旧版全局mbox用于[!DNL Adobe Target]活动。
 title: 我是否可以使用旧版实施中的全局mbox？
 feature: at.js
 exl-id: fe608b5e-ff66-4ba2-a622-d4f7307a9ca9
 TQID: https://experienceleague.adobe.com/BCubNDwB8gxZ9bpuCNhxcnFnjB1xQK8ZRkLveinPj4w
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 304
+source-wordcount: '305'
 ht-degree: 19%
-
 ---
-
 # 使用旧版实施中的全局mbox
 
 默认情况下，[!DNL Target]会创建一个名为target-global-mbox的全局mbox，用于运行在[!DNL Target]中创建的活动。 但是，如果您已在您的页面上为旧版实施创建了全局mbox，则可以将该mbox用于[!DNL Target]活动。
