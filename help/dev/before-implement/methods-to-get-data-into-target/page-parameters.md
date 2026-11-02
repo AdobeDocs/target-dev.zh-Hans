@@ -1,26 +1,29 @@
 ---
 keywords: 实施、实施、设置、设置、页面参数
-description: 使用页面参数将数据导入 [!DNL Target] 。
-title: 如何使用页面参数将数据导入 [!DNL Target] ？
+description: 使用页面参数将数据导入[!DNL Target]。
+title: 如何使用页面参数将数据导入[!DNL Target]？
 feature: Implementation
 exl-id: 9bb7157e-a938-4150-8a15-c9bf0a0e2296
 TQID: https://experienceleague.adobe.com/CYhZOFnli-DmREOOZGE2aGNn3x7BJ7uwGA2vfwUSnOk
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: adee20bd-51f4-461d-b9db-d215f8756eeb
+    internal-label: Audiences
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: f6df325aff4a2eb9321b86778d102737493e63bb
 workflow-type: tm+mt
-source-wordcount: 397
+source-wordcount: '399'
 ht-degree: 31%
-
 ---
-
 # 页面参数
 
 页面参数（也称为“mbox参数”）是直接通过页面代码传入的名称/值对，这些名称/值对不会存储在访客的配置文件中以供将来使用。

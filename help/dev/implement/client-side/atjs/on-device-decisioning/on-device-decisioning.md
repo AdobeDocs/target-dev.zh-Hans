@@ -7,30 +7,42 @@ exl-id: bd0e062f-c259-46f3-adba-e380af058ac8
 TQID: https://experienceleague.adobe.com/5cYQQDwAwUbKanR3Wbt7ckKnGwHvz3arqn0zjdz6SBc
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: adee20bd-51f4-461d-b9db-d215f8756eeb
+    internal-label: Audiences
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: bcc5edb5-84c3-4940-9f84-ed88b6c16274
+    internal-label: Experimentation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
+    internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
+    internal-label: Machine learning
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 235baadf4059d2c363368408012630d6619aef99
 workflow-type: tm+mt
-source-wordcount: 3835
+source-wordcount: '3835'
 ht-degree: 4%
-
 ---
-
 # 针对at.js的[!UICONTROL 设备上决策]
 
 从版本2.5.0开始，at.js提供[!UICONTROL 设备上决策]。 [!UICONTROL 设备上决策]允许您在浏览器上缓存[A/B测试](https://experienceleague.adobe.com/docs/target/using/activities/abtest/test-ab.html?lang=zh-Hans)和[体验定位](https://experienceleague.adobe.com/docs/target/using/activities/experience-targeting/experience-target.html?lang=zh-Hans) (XT)活动，以执行内存中决策，而无需向[!DNL Adobe Target] Edge Network发送阻止网络请求。
@@ -58,7 +70,7 @@ ht-degree: 4%
 * 受众定位
 * 分配方法
 
-有关详细信息，请参阅[!UICONTROL 设备上决策][&#128279;](/help/dev/implement/client-side/atjs/on-device-decisioning/supported-features.md)的支持的功能。
+有关详细信息，请参阅[!UICONTROL 设备上决策]&#x200B;[&#128279;](/help/dev/implement/client-side/atjs/on-device-decisioning/supported-features.md)的支持的功能。
 
 ## [!UICONTROL 设备上决策]如何工作？
 
@@ -113,7 +125,7 @@ ht-degree: 4%
 
 [!UICONTROL 设备上决策]能够以惊人的速度提供您的体验和个性化活动，因为决策来自缓存的规则构件，该构件包含您所有符合[!UICONTROL 设备上决策]条件的活动。
 
-要了解哪些活动符合[!UICONTROL 设备上决策]的条件，请参阅[!UICONTROL 设备上决策][&#128279;](/help/dev/implement/client-side/atjs/on-device-decisioning/supported-features.md)中的支持的功能。
+要了解哪些活动符合[!UICONTROL 设备上决策]的条件，请参阅[!UICONTROL 设备上决策]&#x200B;[&#128279;](/help/dev/implement/client-side/atjs/on-device-decisioning/supported-features.md)中的支持的功能。
 
 仅当在所有需要Target决策的页面上的性能都非常关键时，才应使用此决策方法。 此外，请记住，选择此决策方法时，您不符合[!UICONTROL 设备上决策]条件的[!DNL Target]活动将不会交付或执行。 at.js库2.5.0及更高版本配置为仅查找缓存的规则工件以做出决策。
 
@@ -354,7 +366,7 @@ Target将您符合[!UICONTROL 设备上决策]条件的活动表示为包含元�
 
    首个JSON规则工件生成操作最多可能需要10分钟。
 
-1. 创建并激活[!UICONTROL 设备上决策][&#128279;](/help/dev/implement/client-side/atjs/on-device-decisioning/supported-features.md)支持的活动类型，并验证它是否符合[!UICONTROL 设备上决策]的条件。
+1. 创建并激活[!UICONTROL 设备上决策]&#x200B;[&#128279;](/help/dev/implement/client-side/atjs/on-device-decisioning/supported-features.md)支持的活动类型，并验证它是否符合[!UICONTROL 设备上决策]的条件。
 1. 通过at.js设置UI将&#x200B;**[!UICONTROL 决策方法]**&#x200B;设置为&#x200B;**[!UICONTROL “混合”]**&#x200B;或&#x200B;**[!UICONTROL “仅限设备端”]**。
 1. 下载At.js 2.5.0及更高版本并将其部署到您的页面。
 

@@ -1,29 +1,34 @@
 ---
 keywords: at.js FAQ, at.js 常见问题解答, 常见问题解答, 闪烁, 加载器, 页面加载器, 跨域, 文件大小, x-domain, at.js 和 mbox.js, 仅限 x, Safari, 单页应用程序, 缺少选择器, 选择器, tt.omtrdc.net, spa, Adobe Experience Manager, AEM, IP 地址, httponly, HttpOnly, 安全, IP, Cookie 域
-description: 阅读有关 [!DNL Adobe Target] at.js JavaScript库的常见问题解答。
+description: 阅读有关[!DNL Adobe Target] at.js JavaScript库的常见问题解答。
 title: 有关at.js的常见问题和解答有哪些？
 feature: at.js
 exl-id: 362ccc5b-8731-46c0-bc52-3e55c273e216
 TQID: https://experienceleague.adobe.com/wOC67fpxKtZKP3-o-T86oA-HqySuPGebT9W5LUHuxSA
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+    internal-label: Privacy
 source-git-commit: 235baadf4059d2c363368408012630d6619aef99
 workflow-type: tm+mt
-source-wordcount: 2994
+source-wordcount: '2995'
 ht-degree: 38%
-
 ---
-
 # at.js 常见问题解答
 
 有关[!DNL Adobe Target] at.js JavaScript库的常见问题解答。

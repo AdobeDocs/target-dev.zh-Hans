@@ -1,30 +1,36 @@
 ---
 keywords: 实施、at.js非javascript、adbox、重定向器、mbox
-description: 了解如何在非JavaScript环境中实施 [!DNL Adobe Target] ，例如使用AdBox或重定向器。
-title: 如何为电子邮件实施 [!DNL Target] ？
+description: 了解如何在非JavaScript环境中实施[!DNL Adobe Target]，例如使用AdBox或重定向器。
+title: 如何为电子邮件实施[!DNL Target]？
 feature: Implement Email
 exl-id: dda00b75-5d58-4405-ae58-75e7883a30ed
 TQID: https://experienceleague.adobe.com/NeITIa97pW-yiB6EB-ajqRuBgp9mx-uzdwlREdgotj8
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: c94a34eb-b51c-4dd1-a6a4-46b0d84ccccd
+    internal-label: Implement email
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
+    internal-label: Web experience
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 441
+source-wordcount: '443'
 ht-degree: 62%
-
 ---
-
 # 电子邮件：实施[!DNL Target]
 
 有关在非JavaScript方案（如使用AdBox或重定向器）中实现[!DNL Target]的信息。

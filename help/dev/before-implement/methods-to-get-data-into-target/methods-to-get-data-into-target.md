@@ -1,26 +1,29 @@
 ---
 keywords: 实施，实施，设置，设置，页面参数， tomcat， url编码，页面内配置文件属性， mbox参数，页面内配置文件属性，脚本配置文件属性，批量配置文件更新API，单个文件更新API，客户属性，实施5，实施6，实施7，实施8，实施9，实施0，实施1，实施2，实施3，实施4，实施5，数据提供程序，数据提供程序
-description: 将数据导入 [!DNL Target] （页面参数、配置文件属性、脚本配置文件属性、数据提供程序、单个和批量配置文件更新API、客户属性）。
+description: 将数据导入[!DNL Target]（页面参数、配置文件属性、脚本配置文件属性、数据提供程序、单个和批量配置文件更新API、客户属性）。
 title: 如何将数据导入Target？
 feature: Implementation
 exl-id: a54e306a-ea8e-4d3f-bc5d-b5895b6b9a84
 TQID: https://experienceleague.adobe.com/pmlPWRHb9tnrdSFm7s5OZ-RRsJJOxw-ntBY5AeswIcM
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+    internal-label: Privacy
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 377
+source-wordcount: '377'
 ht-degree: 27%
-
 ---
-
 # 方法概述
 
 此信息介绍了可用于将数据导入Adobe Target的各种方法。

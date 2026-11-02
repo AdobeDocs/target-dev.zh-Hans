@@ -1,27 +1,31 @@
 ---
 keywords: 实施，实施，设置，设置，页面参数
-description: 使用页面内配置文件属性将数据导入 [!DNL Target] 。
-title: 如何使用页面内配置文件属性将数据导入 [!DNL Target] ？
+description: 使用页面内配置文件属性将数据导入[!DNL Target]。
+title: 如何使用页面内配置文件属性将数据导入[!DNL Target]？
 feature: Implementation
 exl-id: c19fd746-21a2-4eb5-8c2a-c24806e09324
 TQID: https://experienceleague.adobe.com/jXWNNl7HfrR03tEoMz7KApX3onc1Zc44IAuXy4QF2tU
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: adee20bd-51f4-461d-b9db-d215f8756eeb
+    internal-label: Audiences
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
+    internal-label: Personalization
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 311
+source-wordcount: '313'
 ht-degree: 40%
-
 ---
-
 # 页面内轮廓属性
 
 [!DNL Adobe Target]中的页面内配置文件属性（也称为“in-mbox”配置文件属性）是直接通过页面代码传递的名称/值对，这些名称/值对存储在访客的配置文件中以供将来使用。
