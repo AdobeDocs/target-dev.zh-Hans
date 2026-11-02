@@ -30,7 +30,7 @@ ht-degree: 0%
 
 本文分享在移动应用程序中实施[!DNL Adobe Target]的最佳实践，该应用程序使用[!DNL Adobe Experience Platform Mobile SDK]在Web视图中使用本机代码。
 
-本文使用GitHub存储库](https://github.com/adobe/aep-sdk-app/){target=_blank}中以[Swift格式编写的[[!DNL Adobe Experience Platform Mobile SDK]](https://developer.adobe.com/client-sdks/documentation/getting-started/){target=_blank}和[!DNL Target]集成，使用示例iOS应用程序。
+本文使用GitHub存储库[&#128279;](https://github.com/adobe/aep-sdk-app/){target=_blank}中以Swift格式编写的[[!DNL Adobe Experience Platform Mobile SDK]](https://developer.adobe.com/client-sdks/documentation/getting-started/){target=_blank}和[!DNL Target]集成，使用示例iOS应用程序。
 
 在现实中，您的企业应用程序可能会使用移动应用程序中的Web视图。 Web视图是一个使用URL加载网页的容器。 该容器类似于没有控件的浏览器窗口。 在iOS中，处理网页时，Web视图容器可充当Safari浏览器。
 

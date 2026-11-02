@@ -1,6 +1,6 @@
 ---
 keywords: 实施， javascript库， js， atjs，设备上决策，设备上决策，规则构件， $8
-description: 了解[!UICONTROL 设备上决策]]使用的JSON规则构件。
+description: 了解[!UICONTROL 设备上决策]&rbrack;使用的JSON规则构件。
 title: JSON规则工件在“设备端决策”中执行什么操作？
 feature: at.js
 exl-id: 14413ccf-b55e-48a8-a474-4401eb1b50fc
