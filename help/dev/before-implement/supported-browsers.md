@@ -22,9 +22,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
+source-git-commit: 4d1a60ca866f126520e9a17257adc50114ddd8e7
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '452'
 ht-degree: 19%
 ---
 # 支持的浏览器
@@ -45,7 +45,7 @@ ht-degree: 19%
 | 设备类型 | 浏览器版本 |
 |--- |--- |
 | [!DNL Windows] | <ul><li>[!DNL Microsoft Edge]</li><li>[!DNL Google Chrome]</li><li>[!DNL Mozilla Firefox]</li></ul> |
-| [!DNL Mac] | <ul><li>[!DNL Microsoft Edge]</li><li>[!DNL Google Chrome]</li><li>[!DNL Mozilla Firefox]</li></ul> |
+| [!DNL Mac] | <ul><li>[!DNL Microsoft Edge]</li><li>[!DNL Google Chrome]</li><li>[!DNL Mozilla Firefox]</li><li>[!DNL Safari]</li></ul> |
 
 ## 可视化编辑要求
 
@@ -53,7 +53,7 @@ ht-degree: 19%
 
 >[!NOTE]
 >
->[!DNL Google Chrome]和[!DNL Microsoft Edge]目前是唯一支持[!DNL Adobe Target]中网页可视化编辑的浏览器。
+>[!DNL Google Chrome]和[!DNL Microsoft Edge]目前是唯一支持[!DNL Adobe Target]中网页可视化编辑的浏览器。 [!DNL Safari]不支持VEC或EEC。
 
 
 ## 内容投放
