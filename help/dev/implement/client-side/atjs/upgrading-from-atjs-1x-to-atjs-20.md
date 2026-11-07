@@ -800,6 +800,6 @@ at.js 2.*x* JSON有效负载：
 
 at.js 2.*x*&#x200B;增强了Adobe [!DNL Target]对SPA的支持，并与其他Experience Cloud解决方案集成。 该视频介绍了如何将所有内容结合到一起。
 
->[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507933/?captions=chi_hans&quality=12)
 
 有关详细信息，请参阅[了解at.js 2.*x*&#x200B;的工作方式](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=zh-Hans)。

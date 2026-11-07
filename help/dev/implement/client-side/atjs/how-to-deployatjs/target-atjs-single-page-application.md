@@ -339,7 +339,7 @@ at.js 2.x API允许您通过多种方式自定义您的[!DNL Target]实施，但
 
 ### 了解 at.js 2.x 的工作原理
 
->[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507933/?captions=chi_hans&quality=12)
 
 有关更多信息，请参阅[了解 at.js 2.x 的工作方式](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=zh-Hans)。
 
