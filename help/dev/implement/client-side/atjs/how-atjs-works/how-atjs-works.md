@@ -94,7 +94,7 @@ at.js库是[!DNL Adobe Target]的客户端实施的实施库。 使用 at.js 库
 
 at.js 2.x 增强了 Adobe Target 对 SPA 的支持，并与其他 Experience Cloud 解决方案集成。 该视频介绍了如何将所有内容结合到一起。
 
->[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507933/?captions=chi_hans&quality=12)
 
 有关更多信息，请参阅[了解 at.js 2.x 的工作方式](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=zh-Hans)。
 
